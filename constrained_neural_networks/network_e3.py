@@ -8,10 +8,10 @@ from e3nn import o3
 from e3nn.math import soft_one_hot_linspace
 from e3nn.nn import Gate
 
-from src.EQ_operations import SelfInteraction, Convolution, tp_path_exists
-from src.project_uplift import ProjectUpliftEQ
-from src.utils import smooth_cutoff
-from src.vizualization import plot_water
+from constrained_neural_networks.EQ_operations import SelfInteraction, Convolution, tp_path_exists
+from constrained_neural_networks.project_uplift import ProjectUpliftEQ
+from constrained_neural_networks.utils import smooth_cutoff
+from constrained_neural_networks.vizualization import plot_water
 
 
 class neural_network_equivariant(torch.nn.Module):

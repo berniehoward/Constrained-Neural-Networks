@@ -1,12 +1,12 @@
 import torch
 
-from src.constraints import generate_constraints
-from src.dataloader import load_data_wrapper
-from src.loss import Loss, loss_wrapper
-from src.networks import generate_neural_network
-from src.optimization import generate_constraints_minimizer
-from src.training import optimize_model
-from src.utils import fix_seed, configuration_processor
+from constrained_neural_networks.constraints import generate_constraints
+from constrained_neural_networks.dataloader import load_data_wrapper
+from constrained_neural_networks.loss import Loss, loss_wrapper
+from constrained_neural_networks.networks import generate_neural_network
+from constrained_neural_networks.optimization import generate_constraints_minimizer
+from constrained_neural_networks.training import optimize_model
+from constrained_neural_networks.utils import fix_seed, configuration_processor
 
 torch.set_printoptions(precision=10)
 

@@ -8,7 +8,7 @@ from torch_geometric.utils import scatter
 
 # from torch_scatter import scatter
 
-from src.utils import smooth_cutoff
+from constrained_neural_networks.utils import smooth_cutoff
 
 
 class Mixing(nn.Module):

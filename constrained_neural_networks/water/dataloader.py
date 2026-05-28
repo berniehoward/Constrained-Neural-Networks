@@ -1,8 +1,8 @@
 import numpy as np
 import torch
 
-from src.dataloader_utils import data_split, generate_dataloaders
-from src.utils import convert_snapshots_to_future_state_dataset, atomic_masses
+from constrained_neural_networks.dataloader_utils import data_split, generate_dataloaders
+from constrained_neural_networks.utils import convert_snapshots_to_future_state_dataset, atomic_masses
 
 
 def load_water_data(file, use_val, use_test, metafile, n_train, n_val, n_test, batchsize_train, batchsize_val, nskip, device, data_id):

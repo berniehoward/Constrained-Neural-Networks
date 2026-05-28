@@ -1,31 +1,36 @@
 [tool.poetry]
-name = "Constrained-Neural-Networks"
-version = "1.1"
-description = "A framework for building constrained neural networks"
+name = "constrained-neural-networks"
+version = "1.2.0"
+description = "Constraint framework for neural networks (Boesen, Haber & Ascher, arXiv:2211.14302). Fork with pip-installable packaging."
 authors = ["Tue Boesen <tue.boesen@protonmail.com>"]
 license = "MIT"
 readme = "README.md"
-
-[[tool.poetry.source]]
-name = "pytorch-geometric"
-url = "https://data.pyg.org/whl/torch-2.2.0+cu121.html"
-priority = "explicit"
+packages = [
+    { include = "constrained_neural_networks" },
+]
 
 [tool.poetry.dependencies]
 python = ">=3.10"
 torch = ">=1.5"
+omegaconf = "^2.3.0"
+
+# Heavy / hardware-specific deps live under an opt-in extra so a default
+# install works on Mac/MPS and doesn't pull mlflow + e3nn + torch-geometric
+# + a CUDA-pinned torch-cluster wheel. The constraints/optimization modules
+# (the core of the paper) only need torch + omegaconf.
+[tool.poetry.group.examples]
+optional = true
+
+[tool.poetry.group.examples.dependencies]
 matplotlib = ">=3.7.1"
 numpy = ">=1.24.2"
 e3nn = "^0.5.1"
 multibodypendulum = "^0.2.4"
 pandas = "^2.2.0"
-omegaconf = "^2.3.0"
 mlflow = "^2.10.2"
 tqdm = "^4.66.2"
 hydra-core = "^1.3.2"
 torch-geometric = "^2.5.0"
-torch-cluster = {version = "^1.6.3+pt21cu121", source = "pytorch-geometric"}
-
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=7.2.2"

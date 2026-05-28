@@ -1,8 +1,8 @@
 from omegaconf import OmegaConf
 
-from src.imagedenoising.dataloader import load_imagedenoising_data
-from src.multibodypendulum.dataloader import load_multibodypendulum_data
-from src.water.dataloader import load_water_data
+from constrained_neural_networks.imagedenoising.dataloader import load_imagedenoising_data
+from constrained_neural_networks.multibodypendulum.dataloader import load_multibodypendulum_data
+from constrained_neural_networks.water.dataloader import load_water_data
 
 
 def load_data_wrapper(c):

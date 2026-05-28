@@ -1,9 +1,9 @@
 import torch
 from omegaconf import OmegaConf
 
-from src.network_e3 import neural_network_equivariant
-from src.network_mim import neural_network_mimetic
-from src.network_resnet import neural_network_resnet
+from constrained_neural_networks.network_e3 import neural_network_equivariant
+from constrained_neural_networks.network_mim import neural_network_mimetic
+from constrained_neural_networks.network_resnet import neural_network_resnet
 
 
 def generate_neural_network(c, con_fnc):

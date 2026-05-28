@@ -6,7 +6,7 @@ import torch
 import torch.nn as nn
 from omegaconf import OmegaConf
 
-from src.constraints import ConstraintTemplate
+from constrained_neural_networks.constraints import ConstraintTemplate
 
 
 def generate_constraints_minimizer(c,con_fnc):

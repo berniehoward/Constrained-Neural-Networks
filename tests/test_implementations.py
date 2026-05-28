@@ -1,6 +1,6 @@
 import os
 from hydra import compose, initialize
-from src.main import main
+from constrained_neural_networks.main import main
 
 
 def test_all():

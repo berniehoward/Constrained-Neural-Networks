@@ -6,7 +6,7 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset, DataLoader
 
-from src.dataloader_utils import data_split, generate_dataloaders, attach_edge_generator
+from constrained_neural_networks.dataloader_utils import data_split, generate_dataloaders, attach_edge_generator
 
 
 def load_imagedenoising_data(file, use_val, use_test, metafile, n_train, n_val, n_test, batchsize_train, batchsize_val, nskip, device, data_id):

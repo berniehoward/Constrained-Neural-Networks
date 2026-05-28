@@ -5,8 +5,8 @@ import pytest
 import torch
 from omegaconf import OmegaConf
 
-from src.constraints import generate_constraints, ConstraintTemplate
-from src.optimization import generate_constraints_minimizer, MinimizationTemplate
+from constrained_neural_networks.constraints import generate_constraints, ConstraintTemplate
+from constrained_neural_networks.optimization import generate_constraints_minimizer, MinimizationTemplate
 
 
 @pytest.fixture

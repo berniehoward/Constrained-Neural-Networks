@@ -1,7 +1,7 @@
 import torch
 import torch.nn.functional as F
 
-from src.utils import LJ_potential
+from constrained_neural_networks.utils import LJ_potential
 
 
 def loss_wrapper(var_ids, loss_type):

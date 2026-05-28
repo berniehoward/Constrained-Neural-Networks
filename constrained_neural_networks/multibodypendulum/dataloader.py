@@ -2,9 +2,9 @@ import multibodypendulum as mbp
 import numpy as np
 import torch
 
-from src.dataloader_utils import data_split, generate_dataloaders, attach_edge_generator
-from src.utils import convert_snapshots_to_future_state_dataset
-from src.vizualization import plot_pendulum_snapshot
+from constrained_neural_networks.dataloader_utils import data_split, generate_dataloaders, attach_edge_generator
+from constrained_neural_networks.utils import convert_snapshots_to_future_state_dataset
+from constrained_neural_networks.vizualization import plot_pendulum_snapshot
 
 
 def load_multibodypendulum_data(file, use_val, use_test, metafile, n_train, n_val, n_test, batchsize_train, batchsize_val, nskip, device, data_id):

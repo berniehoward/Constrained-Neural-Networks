@@ -1,7 +1,7 @@
 import hydra
 from omegaconf import DictConfig
 
-from src.main import main
+from constrained_neural_networks.main import main
 
 
 @hydra.main(version_base=None, config_path="./../config", config_name="multibodypendulum_tables")

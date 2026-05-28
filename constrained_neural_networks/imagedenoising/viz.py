@@ -12,13 +12,13 @@ from matplotlib import pyplot as plt
 from omegaconf import DictConfig, OmegaConf
 import pandas as pd
 
-from src.constraints import generate_constraints
-from src.dataloader import load_data_wrapper
-from src.imagedenoising.create_imagedenoising_data import div_cc
-from src.imagedenoising.dataloader import load_imagedenoising_data
-from src.network_resnet import neural_network_resnet
-from src.networks import generate_neural_network
-from src.optimization import generate_constraints_minimizer
+from constrained_neural_networks.constraints import generate_constraints
+from constrained_neural_networks.dataloader import load_data_wrapper
+from constrained_neural_networks.imagedenoising.create_imagedenoising_data import div_cc
+from constrained_neural_networks.imagedenoising.dataloader import load_imagedenoising_data
+from constrained_neural_networks.network_resnet import neural_network_resnet
+from constrained_neural_networks.networks import generate_neural_network
+from constrained_neural_networks.optimization import generate_constraints_minimizer
 import torch.nn.functional as F
 
 
